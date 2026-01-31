@@ -1,0 +1,62 @@
+.hero {
+  height: 90vh;
+  background-image: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+.overlay h1 {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.overlay p {
+  max-width: 700px;
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+.overlay button {
+  padding: 12px 30px;
+  background-color: #4f7cff;
+  border: none;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+
+  .overlay h1 {
+    font-size: 32px;
+  }
+
+  .overlay p {
+    font-size: 14px;
+    max-width: 90%;
+  }
+
+  .overlay button {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+}
+

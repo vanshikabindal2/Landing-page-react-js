@@ -1,0 +1,75 @@
+.Team1 {
+  padding: 80px 60px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.line {
+  width: 60px;
+  height: 4px;
+  background: #4f6fff;
+  margin: 15px auto;
+}
+
+.Team2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* TEAM CARD */
+.team-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(79, 111, 255, 0.85);
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.team-card:hover .overlay {
+  opacity: 1;
+}
+
+
+@media (max-width: 768px) {
+  .Team1 {
+    padding: 50px 20px;
+  }
+
+  .Team2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .team-card img {
+    height: 180px;
+  }
+
+  .overlay {
+    font-size: 14px;
+    text-align: center;
+  }
+}
